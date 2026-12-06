@@ -1,0 +1,19 @@
+[
+  { "code": "TW-101", "type": "towel", "name": "Royal Terry Bath Towel", "sizes": ["24x48", "27x54", "30x60", "35x70"], "color": "Maroon", "hex": "#7a1f2b", "price": "", "photo": "images/products/TW-101.webp", "thumb": "images/products/thumbs/TW-101.webp", "sample": true },
+  { "code": "TW-102", "type": "towel", "name": "Royal Terry Bath Towel", "sizes": ["24x48", "27x54", "30x60", "35x70"], "color": "Navy", "hex": "#1f2a4d", "price": "", "photo": "images/products/TW-102.webp", "thumb": "images/products/thumbs/TW-102.webp", "sample": true },
+  { "code": "TW-103", "type": "towel", "name": "Royal Terry Bath Towel", "sizes": ["24x48", "27x54", "30x60", "35x70"], "color": "Ivory", "hex": "#e9dfc8", "price": "", "photo": "images/products/TW-103.webp", "thumb": "images/products/thumbs/TW-103.webp", "sample": true },
+  { "code": "TW-201", "type": "towel", "name": "Striped Hand Towel", "sizes": ["12x12", "16x27", "20x40"], "color": "Teal", "hex": "#2f6f6a", "price": "", "photo": "images/products/TW-201.webp", "thumb": "images/products/thumbs/TW-201.webp", "sample": true },
+  { "code": "TW-202", "type": "towel", "name": "Striped Hand Towel", "sizes": ["12x12", "16x27", "20x40"], "color": "Charcoal", "hex": "#3b3d42", "price": "", "photo": "images/products/TW-202.webp", "thumb": "images/products/thumbs/TW-202.webp", "sample": true },
+
+  { "code": "CF-301", "type": "comforter", "name": "Quilted Damask Comforter", "sizes": ["Single", "Double", "King"], "color": "Gold", "hex": "#a8792a", "price": "", "photo": "images/products/CF-301.webp", "thumb": "images/products/thumbs/CF-301.webp", "sample": true },
+  { "code": "CF-302", "type": "comforter", "name": "Quilted Damask Comforter", "sizes": ["Single", "Double", "King"], "color": "Plum", "hex": "#5a2a4a", "price": "", "photo": "images/products/CF-302.webp", "thumb": "images/products/thumbs/CF-302.webp", "sample": true },
+  { "code": "CF-401", "type": "comforter", "name": "Garden Floral Comforter", "sizes": ["Single", "Double"], "color": "Rose", "hex": "#c46b74", "price": "", "photo": "images/products/CF-401.webp", "thumb": "images/products/thumbs/CF-401.webp", "sample": true },
+
+  { "code": "BS-501", "type": "bedsheet", "name": "Ajrak Print Bed Sheet", "sizes": ["Single", "Double", "King"], "color": "Indigo", "hex": "#23306b", "price": "", "photo": "images/products/BS-501.webp", "thumb": "images/products/thumbs/BS-501.webp", "sample": true },
+  { "code": "BS-502", "type": "bedsheet", "name": "Ajrak Print Bed Sheet", "sizes": ["Single", "Double", "King"], "color": "Madder Red", "hex": "#9e2b3a", "price": "", "photo": "images/products/BS-502.webp", "thumb": "images/products/thumbs/BS-502.webp", "sample": true },
+  { "code": "BS-601", "type": "bedsheet", "name": "Mughal Bloom Bed Sheet", "sizes": ["Double", "King"], "color": "Mint", "hex": "#a9d0bb", "price": "", "photo": "images/products/BS-601.webp", "thumb": "images/products/thumbs/BS-601.webp", "sample": true },
+
+  { "code": "PN-701", "type": "pona", "name": "Kitchen Check Pona", "sizes": ["18x18", "22x22"], "color": "Red", "hex": "#b23a3a", "price": "", "photo": "images/products/PN-701.webp", "thumb": "images/products/thumbs/PN-701.webp", "sample": true },
+  { "code": "PN-702", "type": "pona", "name": "Kitchen Check Pona", "sizes": ["18x18", "22x22"], "color": "Green", "hex": "#3f7a4a", "price": "", "photo": "images/products/PN-702.webp", "thumb": "images/products/thumbs/PN-702.webp", "sample": true },
+  { "code": "PN-801", "type": "pona", "name": "Tilla Border Pona", "sizes": ["20x20"], "color": "Cream", "hex": "#efe3c8", "price": "", "photo": "images/products/PN-801.webp", "thumb": "images/products/thumbs/PN-801.webp", "sample": true }
+]
